@@ -1,0 +1,10 @@
+{
+  "name": "my/auth-core",
+  "autoload": {
+    "psr-4": {
+      "AuthCore\\": "src/"
+    }
+  },
+  "require": {}
+}
+
